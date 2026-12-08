@@ -1,8 +1,8 @@
 {
   "latest_version": "1.0.55",
-  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@19fc7992d7806c8af55b81aa8d335924c9041252/OHT.AutoStats.dll",
+  "dll_url": "https://raw.githubusercontent.com/yufuwei/oht-release/19fc7992d7806c8af55b81aa8d335924c9041252/OHT.AutoStats.dll",
   "sha256": "2efbdc123b1ecd1d15798755ddfde01760489c646a27a9f3df7989e0a34da9f1",
-  "changelog": "1.0.55 紧急修复: OHTVERSION 确认下载后 AutoCAD 卡死/电脑无法操作——根因是流式下载在 CDN 停流时无超时、主线程同步等待导致进程冻结; 现每次尝试限 60s 总预算、超时给可读提示并支持重试。同版: STK 载具顶净空(FOUP 615/SMIF 567/RSP150 567)",
+  "changelog": "1.0.55 紧急修复: OHTVERSION 确认下载后 AutoCAD 卡死/电脑无法操作——根因是流式下载在 CDN 停流时无超时、主线程同步等待导致进程冻结; 现每次尝试限 60s 总预算、超时给可读提示。下载源改 GitHub raw(与清单同域)",
   "min_version": "1.0.0",
-  "signature": "KH5YMJPDvTB-iyMYqctzl3ELt8D1vgFji5EJkwpo2wqbzL1iFjQGsQiiWuokVxKgDZf7mIJ2OLvTxIDoTeup4m6rPh76S_Fv2i70riNW3IB9jJIbcV93mbJJ-t5EntR3hLQy-eh0F76VkhD2dtrQ0cq4oizoPp_WtzBR68a_kNUu_ox6gtRfMh8D1D2UpiJII6DkAusA3cC0XQOOI9YvfInQkqXzAX2hqCkz1piJkY9Kd7bPDsK-lG65pr7XtpOwVCbfDcW0EGXKV9FZ3WFCBpLeRc8fqWkLE1AXNxAWRKyjWmTEbeIe2kQBoaeN3ZZKFmtr3FUib8Hm35UarGmeDA"
+  "signature": "OFFheVJkGKbsaqkVgh7B0mEZo8NlfnzCVEX1DAxw6Q-JdTiVHVAUQs0WiFFU7Di0tFGvGkDOsDbT6l_7rCB7JMQiK5hrxycvJ2NV_ANn2mGMVrsEiY8PQVMCiuHvdn_HOuMwW8Wcd2kqKYNsJiMK-2q1tpBmmDJ_SFtyXZqXGTEjUxdIzmgY2dYfXhkCISo81LQRJNnRPtXhZQMWWDziRbxcdjNqbOqi9knvTAAFsk1ex83tSq6stCHTid-qpCAZ_zyBDcjGrgCjQJdJSJ5YtcrgNSdOXThI-Tbgz2gU-7TBEknGWavlTEOwOETdN7zCGVdOcbq6fjJGo9h559oGCA"
 }

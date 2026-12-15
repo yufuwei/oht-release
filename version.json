@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.55",
-  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@19fc7992d7806c8af55b81aa8d335924c9041252/OHT.AutoStats.dll",
-  "sha256": "2efbdc123b1ecd1d15798755ddfde01760489c646a27a9f3df7989e0a34da9f1",
-  "changelog": "1.0.55: 修复 OHTVERSION 下载卡死后 AutoCAD 无响应(增加停流超时保护) + STK 载具顶净空 FOUP 615/SMIF POD 567/RSP150 567 + 含 1.0.54 版本管控三命令(OHTSNAPSHOT/OHTLOG/OHTDIFF)/STK 属性表 Color 行/直轨长度口径修复",
+  "latest_version": "1.0.56",
+  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@be2413bd3a1a3ff0b63df3533af9b52eace3dffa/OHT.AutoStats.dll",
+  "sha256": "c99b825002748897e583a6b02112d671dfbb03e8eda1e2a93d4cee6740ea4e30",
+  "changelog": "1.0.56: 修复客户更新无法下载——下载改为空闲超时(20s无数据才中止,慢速不断流不被误杀)+多镜像自动回退(jsDelivr主站/fastly/gcore/GitHub raw,逐个校验SHA256); 含1.0.55下载卡死保护与STK载具顶净空更新",
   "min_version": "1.0.0",
-  "signature": "izDCcsMU_QCdXLb_mHxHEgHDrZ4NSmxPFZVoPaypFYFYWO5Jen51REjHV66YjQR8tuG-bbBdwsCV9mbMUiH5QJnApqdZHcaCte8MA0Xq0_IyZecmUTlxvyNCKtSltLutowNYT0KhelmwEgrPnBDtthl3kxLimrsK34pyHKho-CFt0fLPlJmhEsR_nItZ4Ul2Xjl0ZaH2W07HN8sKKAYu2YWPu5VXlUUFQxOjIzwvI5WhDzTfYO68w_LuPbt5IE9E3T0e-wj7YqGwDdy8M3IYKo6EGC_8pY26SmKdmqfIMkCb-Xv-g53Qq9Vl8rYBFz8L5ipPhUwp-jd_0WAPsQRghA"
+  "signature": "O-ykdB43ox5rQY77hMhFEV-Hua0YKyg_82zkuvx59v8GS9SkfR-xwHCJs9eUHLckNGvaFamHhl7Ns25AZnbnMrOaxopLY1ifXYlRvJ7Q7x-_5FHGWd5Mbke8yVH4UIzc4Zqq-e5hPCEvLJDKBNaqami7W9x-L-KnFyaxhNmy96pocq8oqubbwE8_QtXRi4U2-n6Jm8rGi3QHhL3dqW91mP0CBEM7OBM02IS2vrWicTcUDQNuWCj0t4wY2Al7nlHRWc_nB3By178a-fS9I4cjdEoE4YQ6XFqpOn0105ttleLgWVNgu6YIuEe37iEUMvzRnzSnXWR84xexbWtYeGNNBw"
 }

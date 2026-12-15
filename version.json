@@ -4,5 +4,5 @@
   "sha256": "c99b825002748897e583a6b02112d671dfbb03e8eda1e2a93d4cee6740ea4e30",
   "changelog": "1.0.56: 修复客户更新无法下载——下载改为空闲超时(20s无数据才中止,慢速不断流不被误杀)+多镜像自动回退(jsDelivr主站/fastly/gcore/GitHub raw,逐个校验SHA256); 含1.0.55下载卡死保护与STK载具顶净空更新",
   "min_version": "1.0.0",
-  "signature": "O-ykdB43ox5rQY77hMhFEV-Hua0YKyg_82zkuvx59v8GS9SkfR-xwHCJs9eUHLckNGvaFamHhl7Ns25AZnbnMrOaxopLY1ifXYlRvJ7Q7x-_5FHGWd5Mbke8yVH4UIzc4Zqq-e5hPCEvLJDKBNaqami7W9x-L-KnFyaxhNmy96pocq8oqubbwE8_QtXRi4U2-n6Jm8rGi3QHhL3dqW91mP0CBEM7OBM02IS2vrWicTcUDQNuWCj0t4wY2Al7nlHRWc_nB3By178a-fS9I4cjdEoE4YQ6XFqpOn0105ttleLgWVNgu6YIuEe37iEUMvzRnzSnXWR84xexbWtYeGNNBw"
+  "signature": "VTyrMiVWeyaWUl0_Y-Qnl_wMQ4IwTE12E1QlJp1mGTYdUsxE1eGviHMpIoWobeVIkasu417MwqsgZGQww2E1CAHjB2ZTUJwvSJD5wmmmSQ9dzyrxz9yJrCyIL_EYc3GSHfc9M3oh1t_hwUxu2iv8jbxC-UWp5vokFKbnkj-q3YMIr-CFNu79cj7lRH8aD3rLl_qgzC_lmoHynoBPe5QzFb1KJDC76IPNWOhbWGemCkcv2o9GOJQBLEkkFnZHvASTef41ZjJqzQJdt_Y8wnZRAGql568XxlThv13yYVMcg-ERNXFfNyfnZefLi0P7I8pWRajNHbG3HU0LHcHJMyPCGw"
 }

@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.56",
-  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@be2413bd3a1a3ff0b63df3533af9b52eace3dffa/OHT.AutoStats.dll",
-  "sha256": "c99b825002748897e583a6b02112d671dfbb03e8eda1e2a93d4cee6740ea4e30",
-  "changelog": "1.0.56: 修复客户更新无法下载——下载改为空闲超时(20s无数据才中止,慢速不断流不被误杀)+多镜像自动回退(jsDelivr主站/fastly/gcore/GitHub raw,逐个校验SHA256); 含1.0.55下载卡死保护与STK载具顶净空更新",
+  "latest_version": "1.0.60",
+  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@22ea8a9bad0fba41c831c06676250620bd1bc3dc/OHT.AutoStats.dll",
+  "sha256": "760bef930e22aa9462f822df21ec77175b90b2a5901c0037b44e334f3aff9482",
+  "changelog": "1.0.60: 新增 OHTSTRETCH 动态块直轨自动拉伸 / OHTSTRETCHRESET 全部拉伸重置；新增图纸版本管控（面板版本页 + OHTSNAPSHOT/OHTLOG/OHTDIFF）；修复 OHTSNAPSHOT 改图后保存必败、OHTVERSION 进度显示、激活命令提示等多项问题；面板排版整改（8 页签深色风格、主按钮上移、FOUP 顶净空初始值修正）；修复仿真预处理 OHB 中心线提取为空",
   "min_version": "1.0.0",
-  "signature": "VTyrMiVWeyaWUl0_Y-Qnl_wMQ4IwTE12E1QlJp1mGTYdUsxE1eGviHMpIoWobeVIkasu417MwqsgZGQww2E1CAHjB2ZTUJwvSJD5wmmmSQ9dzyrxz9yJrCyIL_EYc3GSHfc9M3oh1t_hwUxu2iv8jbxC-UWp5vokFKbnkj-q3YMIr-CFNu79cj7lRH8aD3rLl_qgzC_lmoHynoBPe5QzFb1KJDC76IPNWOhbWGemCkcv2o9GOJQBLEkkFnZHvASTef41ZjJqzQJdt_Y8wnZRAGql568XxlThv13yYVMcg-ERNXFfNyfnZefLi0P7I8pWRajNHbG3HU0LHcHJMyPCGw"
+  "signature": "Tt_d2qJc2D1d3fbWsR20uFXd1rGxtKR2WQ2V6h4NdQ8l3mVudZxCtB8UDFToP7PSNhds0XrTUkjeheT0VLxinswz1Qv7kpJfmrhOIfpIeatqhllT0Xyde7EP-zmmylMrI1WgxD7hW6HWNnJP2b8EkmYECJVUe0U2UH8EnSaa1QcURw_k3dqKN0j8BWdtgmqnA9oYOWqEi1WTa1eRu0ZY5cYAmHrhrLJoW01HWPdQRjP6zgGpOg2v4ZBhey4yckhmvAWujPPfcLlsUQmGs0qgyTOpfpTgEActeTZXqNJME8ckSlcwZLqkIsXEHdS6DDOQzLaiEqTP4B3lPKqR2sO-kw"
 }

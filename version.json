@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.61",
-  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@aae7785ebf4326a7e8feb969014f32904614c563/OHT.AutoStats.dll",
-  "sha256": "16176419a32e58cd7b762dd8e8f643753e3c00329edad61f7b2983e973940b07",
-  "changelog": "1.0.61: 新增面板「图层管理」页（四级图层分组 + 打印突出/OHT专看/底图淡显锁定等场景预设 + 单层管理 + 一键还原）与彩色出图（OHTPLOTWINDOW 框选打印范围、OHTEXPORTPDF 一键导出 PDF，自动配置打印样式）；版本管理新增规范命名规则（R主.次 + WIP/REV/REL 阶段）与「按规范名导出」（独立发版目录带走外部参照，可打 ZIP）；面板切换更流畅（页签缓存、大表批量刷新）；统计容差默认值由 5mm 改为 1mm，容差框回车即重新统计",
+  "latest_version": "1.0.62",
+  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@d06643709d1d87d3dfbc73898d293739688ddd08/OHT.AutoStats.dll",
+  "sha256": "f24fea3feeba02aa4f18c7acf7c4a265939f2d97560dd44073908e8e40a7afa6",
+  "changelog": "1.0.62: 图层管理大图性能优化——应用场景预设 / 还原 / 导出 PDF 提速（按需写图层、底图实体只扫一遍、跳过重复的重生成），打印机 / 纸张 / 样式表改为会话缓存（预览与导出不再重复枚举打印设备），图层列表切页不再重建并保留滚动位置，单个图层切换打印不重绘、切换开关/冻结/锁定改轻量刷新，搜索框输入防抖；注意：应用预设与还原产生的图层改动不再进入 CAD 撤销栈，请用面板的「还原」按钮恢复",
   "min_version": "1.0.0",
-  "signature": "zkMQLdRWvjsWvH_alsbXx2BbG0XJf0AOREWbH4vF8AfenbpiHByoc1JzqXqFKlS0jDbHSTTb-O28PO0jpNIpxfJmE4OUkl8M5SCzJmXv45BYZ-nkwXzVzZqQwNT1fv3HBhcq5FDtG9OMnxno73h_vvCAQT5EI9DdLIozMAUd_STR4LJh6nBkc9lTt0cjiqju21zG2uGHmsB8-vFlEskwC8G-fHU0uGymNQHpOEyOM1NnekXXA_seCk9RD7L45scFzFdVt9fKJqOYOLPhIhfFkFdNLA8qw8UNq4KTU6ELUNDEPbAalD7gAnL5zYgpnjZa6fwf5vKNUlzCHZGbyVUCpA"
+  "signature": "LbGGUthbQJfZBBvbP30agW1XKTugXuUO9YkbmjDzfdZK5x8TV-CEBUYc6lpcMTzH_5cowASBPo2_JidTXHPKebZTHshG_QganU5UEIh79J7MITKeeNslltn9fIbEVHvqaaqD7WxyZRQJpug2NDsoxcrVUWZOp-JIdfn5gZ0ZNdIl0t4-EN3iXYbkQ3jItP_LcVZ80tI05F_1BQ9WGCYYExHWvLwAN8sK9K0ozRSvBQlf14eEKflYfMgMOuelz_vAiblU9x2xN-vJAduVo9Z9OQbN1-umnNNNdJvOYIWnPSdv4DIWpntkfx2rXOLIKoBtTrkAKasFdJT5RA3Of8yCxA"
 }

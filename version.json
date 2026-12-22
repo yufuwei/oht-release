@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.60",
-  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@22ea8a9bad0fba41c831c06676250620bd1bc3dc/OHT.AutoStats.dll",
-  "sha256": "760bef930e22aa9462f822df21ec77175b90b2a5901c0037b44e334f3aff9482",
-  "changelog": "1.0.60: 新增 OHTSTRETCH 动态块直轨自动拉伸 / OHTSTRETCHRESET 全部拉伸重置；新增图纸版本管控（面板版本页 + OHTSNAPSHOT/OHTLOG/OHTDIFF）；修复 OHTSNAPSHOT 改图后保存必败、OHTVERSION 进度显示、激活命令提示等多项问题；面板排版整改（8 页签深色风格、主按钮上移、FOUP 顶净空初始值修正）；修复仿真预处理 OHB 中心线提取为空",
+  "latest_version": "1.0.61",
+  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@aae7785ebf4326a7e8feb969014f32904614c563/OHT.AutoStats.dll",
+  "sha256": "16176419a32e58cd7b762dd8e8f643753e3c00329edad61f7b2983e973940b07",
+  "changelog": "1.0.61: 新增面板「图层管理」页（四级图层分组 + 打印突出/OHT专看/底图淡显锁定等场景预设 + 单层管理 + 一键还原）与彩色出图（OHTPLOTWINDOW 框选打印范围、OHTEXPORTPDF 一键导出 PDF，自动配置打印样式）；版本管理新增规范命名规则（R主.次 + WIP/REV/REL 阶段）与「按规范名导出」（独立发版目录带走外部参照，可打 ZIP）；面板切换更流畅（页签缓存、大表批量刷新）；统计容差默认值由 5mm 改为 1mm，容差框回车即重新统计",
   "min_version": "1.0.0",
-  "signature": "Tt_d2qJc2D1d3fbWsR20uFXd1rGxtKR2WQ2V6h4NdQ8l3mVudZxCtB8UDFToP7PSNhds0XrTUkjeheT0VLxinswz1Qv7kpJfmrhOIfpIeatqhllT0Xyde7EP-zmmylMrI1WgxD7hW6HWNnJP2b8EkmYECJVUe0U2UH8EnSaa1QcURw_k3dqKN0j8BWdtgmqnA9oYOWqEi1WTa1eRu0ZY5cYAmHrhrLJoW01HWPdQRjP6zgGpOg2v4ZBhey4yckhmvAWujPPfcLlsUQmGs0qgyTOpfpTgEActeTZXqNJME8ckSlcwZLqkIsXEHdS6DDOQzLaiEqTP4B3lPKqR2sO-kw"
+  "signature": "zkMQLdRWvjsWvH_alsbXx2BbG0XJf0AOREWbH4vF8AfenbpiHByoc1JzqXqFKlS0jDbHSTTb-O28PO0jpNIpxfJmE4OUkl8M5SCzJmXv45BYZ-nkwXzVzZqQwNT1fv3HBhcq5FDtG9OMnxno73h_vvCAQT5EI9DdLIozMAUd_STR4LJh6nBkc9lTt0cjiqju21zG2uGHmsB8-vFlEskwC8G-fHU0uGymNQHpOEyOM1NnekXXA_seCk9RD7L45scFzFdVt9fKJqOYOLPhIhfFkFdNLA8qw8UNq4KTU6ELUNDEPbAalD7gAnL5zYgpnjZa6fwf5vKNUlzCHZGbyVUCpA"
 }

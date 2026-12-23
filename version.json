@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.62",
-  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@d06643709d1d87d3dfbc73898d293739688ddd08/OHT.AutoStats.dll",
-  "sha256": "f24fea3feeba02aa4f18c7acf7c4a265939f2d97560dd44073908e8e40a7afa6",
-  "changelog": "1.0.62: 图层管理大图性能优化——应用场景预设 / 还原 / 导出 PDF 提速（按需写图层、底图实体只扫一遍、跳过重复的重生成），打印机 / 纸张 / 样式表改为会话缓存（预览与导出不再重复枚举打印设备），图层列表切页不再重建并保留滚动位置，单个图层切换打印不重绘、切换开关/冻结/锁定改轻量刷新，搜索框输入防抖；注意：应用预设与还原产生的图层改动不再进入 CAD 撤销栈，请用面板的「还原」按钮恢复",
+  "latest_version": "1.0.64",
+  "dll_url": "https://cdn.jsdelivr.net/gh/yufuwei/oht-release@b84299493766e395c4dfa8c8d06d5d0e68218d46/OHT.AutoStats.dll",
+  "sha256": "f3b3f3be840c3ff36cc6a2f035958b9bf15b8b343c61522acba4784e41b32714",
+  "changelog": "1.0.64 修复历史图纸同名覆盖、索引遗漏、交付 ZIP 夹带旧参照、中文版本名及嵌套块定位。修正重复线和长弧重叠计算，中心线展开长可能变化，块属性统计口径保持不变。按图纸和布局隔离打印与还原，修复框选回调残留。大图预览和出图减少重生成，新增可选快速校稿。为保护原图，底图尺寸标注保留自定义颜色和线宽。",
   "min_version": "1.0.0",
-  "signature": "LbGGUthbQJfZBBvbP30agW1XKTugXuUO9YkbmjDzfdZK5x8TV-CEBUYc6lpcMTzH_5cowASBPo2_JidTXHPKebZTHshG_QganU5UEIh79J7MITKeeNslltn9fIbEVHvqaaqD7WxyZRQJpug2NDsoxcrVUWZOp-JIdfn5gZ0ZNdIl0t4-EN3iXYbkQ3jItP_LcVZ80tI05F_1BQ9WGCYYExHWvLwAN8sK9K0ozRSvBQlf14eEKflYfMgMOuelz_vAiblU9x2xN-vJAduVo9Z9OQbN1-umnNNNdJvOYIWnPSdv4DIWpntkfx2rXOLIKoBtTrkAKasFdJT5RA3Of8yCxA"
+  "signature": "ypP9vqe52oDFce9A7hTbl44P5t8VNLSiOEfkXgdPBf9euq8Vf_tn7a66Ze6QBYkos51bGg9fDcZZrTzITwnCdf6p2qbA6R4NT_O_v_MixIrclw2-wEVK-6HzLqfULFcj6ClZXHu2Rm-es3KHFZMFqzlU0JNz9sxPbPu8ApmB_WAjZUwUxkptVtPO895YuJm6VtEm2dNzZ19x3OHrYTyqN7l73Q-X_jIi7K0vVNkGLXB2i6dclYgy9KDqDM_a4ujOjzoj6SvGA_RoPdNgnWj1d7-rCqTgOZ3qVjofdrHL1THaSkrgWVDcs1CiQEglu84mV4yk5TIEI8Taxy5d0PH_yQ"
 }
